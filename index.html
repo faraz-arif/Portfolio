@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Faraz's Portfolio</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="assets/css/style.css">
+    </head>
+    <body>
+        <header>
+            <nav class="navigation">
+                <a class="navigation-links" href="#home-section">Home</a>
+                <a class="navigation-links" href="#work-section">Projects</a>
+                <a class="navigation-links" href="#contact-section">Contact</a>
+            </nav>
+        </header>
+        <main>
+            <section class="intro-section" id="home-section">
+                <h1 class="name-text">Faraz Arif</h1>
+                <h2 class="subtitle">Aspiring Computer Scientist</h2>
+                <p class="bio">Hi, I am a Computer Science student. I am passionate about making a career in the fast-paced world of computer science and IT.</p>
+            </section>
+            <section class="work-section" id="work-section">
+                <h2 class="work-title">My Work</h2>
+                <div class="projects-grid">
+                    <div class="project">
+                        <div class="project-info">
+                            <h3 class="project-title">Project Title</h3>
+                            <p class="project-description">Project Description</p>
+                            <a href="https://github.com/faraz-arif/2D-Space-Shooter---SFML" class="project-links">Github link</a>
+                        </div>
+                        <img src="assets/images/spsh.webp" class="project-pics" alt="Space Shooter Image">
+                    </div>
+                </div>
+            </section>
+            <footer  id="contact-section">
+                <h2 class="text-links-contact">Links & Contact Me</h2>
+                <div class="links-contact">
+                    <div class="links-section">
+
+                        <div class="link">
+                            <img src="assets/images/github.png" alt="GitHub Logo" class="link-image" width="35%">
+                            <a href="https://github.com/faraz-arif" class="social-names">GitHub</a>
+                        </div>
+
+                        <div class="link">
+                            <img src="assets/images/linkedIn.webp" alt="LinkedIn Logo" class="link-image" width="40%">
+                            <a href="https://www.linkedin.com/in/faraz-arif-cs/" class="social-names">LinkedIn</a>
+                        </div>
+
+                        <div class="link">
+                            <img src="assets/images/Fiverr.png" alt="Fiverr Logo" class="link-image">
+                            <a href="https://www.fiverr.com/users/farazarif123" class="social-names">Fiverr</a>
+                        </div>
+
+                    </div>
+                    <div class="contact-form">
+                        <h2 class="form-heading">Let's connect!</h2>
+                        <form action="https://formspree.io/f/mykqdkbg" method="POST">
+                            <div class="form-entry">
+                                <label for="form-name" class="field-labels">Enter your name:</label>
+                                <input name="name" id="form-name" type="text" placeholder="Your Name" class="field-placeholders" required>
+                            </div>
+                            <div class="form-entry">
+                                <label for="form-email" class="field-labels">Enter your email:</label>
+                                <input name="email" id="form-email" type="email" placeholder="example@xyz.com" class="field-placeholders" required>
+                            </div>
+                            <div class="form-entry">
+                                <label for="form-message" class="field-labels">Enter your message:</label>
+                                <textarea name="message" id = "form-message" placeholder="Type your message here..." class = "scrollable-textbox field-placeholders" required></textarea>
+                            </div>
+                            <div class="submit-button">
+                                <button>Submit</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </footer>
+        </main>
+    </body>
+</html>

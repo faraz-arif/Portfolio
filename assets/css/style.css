@@ -1,0 +1,283 @@
+/* The following lines are used to reset the default  browser styling */
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+*{
+    margin: 0;
+    padding: 0;
+}
+
+/* The following styling includes the html, main, body, header, navigation-links, external-links,projects and contact-me section */
+html, body {
+    min-height: 100vh;
+    background-color: #0F172A;
+}
+main {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    padding: 1rem;
+}
+body {
+    display: flex;
+    flex-direction: column;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #0F172A;
+    margin: 0;
+    padding: 0;
+}
+header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background-color: transparent;
+    padding: 0.5rem 1rem;
+}
+
+/* The following contains code related to the main into-section */
+.intro-section {
+    background-color: #334155;
+    border-radius: 1rem;
+    padding: 10px;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+}
+.name-text {
+    color: #F8FAFC;
+}
+.subtitle {
+    color:#F59E0B;
+}
+.bio {
+    color: #CBD5E1;
+}
+
+/* The following contains code related to the side-navigation */
+.navigation {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5rem;
+    background-color:#1E293B;
+    border-radius: 1rem;
+    padding: 1rem;
+}
+.navigation-links {
+    text-decoration: none;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #64748B;
+    font-size: 1.5rem;
+    transition: all 0.2s ease;
+}
+.navigation-links:hover {
+    font-size: 2rem;
+    color: #FFFFFF;
+}
+
+/* The following contains code related to the links-contact shared section */
+.links-contact {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 1.5rem;
+}
+.text-links-contact {
+    color: #FFFFFF;
+}
+
+/* The following contains code exclusive to the external-links section*/
+.links-section {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+}
+.link-image {
+    max-width: 5rem;
+    max-height: auto;
+}
+.link {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;
+    text-align: center;
+}
+.social-names {
+    color: #E2E8F0;
+}
+
+/* The following contains code related to the projects(work) section */
+.project {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 0.5rem;
+    align-items: flex-start;
+    background-color: #1E293B;
+    border-radius: 1rem;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+}
+.project-info {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 0.75rem;
+    max-width: 60%;
+}
+.project-pics {
+    width : 40%;
+    height :auto;
+    align-self: center;
+}
+.work-title {
+    color: #FFFFFF;
+}
+.project-title {
+    color: #F1F5F9;
+}
+.project-description {
+    color: #F1F5F9;
+}
+.project-links {
+    color: #06B6D4;
+}
+/* The following contains code related to the contact me form */
+.contact-form {
+    background-color: #1E293B;
+    border-radius: 1rem;
+    padding: 1rem;
+}
+.form-entry {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5 rem;
+    margin-bottom: 1rem;
+}
+.scrollable-textbox {
+    max-width: 30rem;
+    height: auto;
+    resize: none;
+    overflow-y: auto;
+}
+.submit-button {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    width: 100%;
+    margin-top: 1rem;
+}
+.submit-button button {
+    background-color: #06b6d4;
+    color: #0f172a;  
+    font-size: 0.95rem;
+    font-weight: 600;
+    padding: 0.6rem 1.5rem;
+    border: none;
+    border-radius: 1rem;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+.submit-button button:hover {
+    background-color: #22d3ee;
+    transform: translateY(-1px);
+}
+.submit-button button:active {
+  transform: translateY(0);
+}
+.form-heading {
+    color: #F1F5F9;
+}
+.field-labels {
+    color: #94A3B8;
+}
+.field-placeholders {
+    color: #475569;
+}
+
+/* The following contains code related to generic tags */
+h1 {
+    font-size: 2rem;
+}
+h2 {
+    font-size: 1.5rem;
+}
+img {
+    border-radius: 1rem;
+}
+a {
+    text-decoration: none;
+    font-family: Arial, Helvetica, sans-serif;
+    gap:0.75rem;
+}
+input,textarea {
+    border: none;
+    background-color: #0F172A;
+    border-radius: 0.5rem;
+    color: #F8FAFC;
+    padding: 0.75rem;
+    font-size: 1rem;
+    width: 100%;
+}
+input:focus,textarea:focus {
+    outline: none;
+}
+
+/* The following contains code when certain device-width is reached */
+@media (min-width: 768px) {
+    body {
+        flex-direction: row;
+        min-height: 100vh;
+    }
+    header {
+        width: 15vw;
+        height: 100vh;
+        position:fixed;
+        left:0;
+        top:0;
+        background-color: transparent;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 2rem 0 2rem 1rem;
+    }
+    main {
+        flex-grow: 1;
+        margin-left: 15vw;
+        padding: 2rem;
+        min-height: 100vh;
+        background-color: #0F172A;
+        display: flex;
+        flex-direction: column;
+        gap: 3rem;
+    }
+    .navigation {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 3.5rem;
+        background-color: #1E293B;
+        border-radius: 1rem;
+        width: 100%;
+        padding: 4rem 0;
+    }
+    .links-contact {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: flex-start;
+        gap: 3rem;
+        margin-top: 2rem;
+    }
+    .links-section {
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        gap: 1.5rem;
+        width: 45%;
+    }
+    .contact-form {
+        width: 50%;
+    }
+}
